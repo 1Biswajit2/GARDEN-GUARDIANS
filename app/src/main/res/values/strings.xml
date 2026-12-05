@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Garden Guardians</string>
+    <string name="tagline">Defend the Enchanted Meadow</string>
+    <string name="btn_play">PLAY</string>
+    <string name="btn_adventure">Adventure</string>
+    <string name="btn_survival">Survival</string>
+    <string name="btn_collection">Plants</string>
+    <string name="btn_daily">Daily</string>
+    <string name="btn_achievements">Awards</string>
+    <string name="btn_settings">Settings</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_pause">Pause</string>
+    <string name="btn_resume">Resume</string>
+    <string name="btn_restart">Restart</string>
+    <string name="btn_exit_battle">Exit to Map</string>
+    <string name="btn_next_level">Next Level</string>
+    <string name="btn_retry">Try Again</string>
+    <string name="btn_claim">Claim</string>
+    <string name="btn_upgrade">Upgrade</string>
+    <string name="label_max_level">MAX LVL</string>
+    <string name="label_locked">Locked</string>
+    <string name="label_victory">GARDEN SAVED!</string>
+    <string name="label_defeat">GARDEN OVERRUN</string>
+    <string name="label_paused">GAME PAUSED</string>
+    <string name="label_survival_over">SURVIVAL COMPLETE</string>
+    <string name="label_boss_battle">BOSS BATTLE</string>
+    <string name="cd_app_background">Enchanted garden background illustration</string>
+    <string name="cd_boss_banner">Shadow Boss approaching banner</string>
+    <string name="cd_energy_icon">Garden energy</string>
+    <string name="cd_coins_icon">Gold coins</string>
+    <string name="cd_stars_icon">Earned stars</string>
+    <string name="cd_shovel_tool">Shovel tool to remove a plant</string>
+    <string name="cd_speed_toggle">Toggle battle speed between 1x and 2x</string>
+</resources>

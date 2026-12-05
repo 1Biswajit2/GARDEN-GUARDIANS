@@ -1,0 +1,6 @@
+{
+  "name": "Garden Guardians",
+  "description": "An original 2D landscape garden tower-defense game with 50 Adventure levels, Survival mode, Boss Battles, 6 upgradeable plants, 6 monster types, daily rewards, and full offline Room persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
