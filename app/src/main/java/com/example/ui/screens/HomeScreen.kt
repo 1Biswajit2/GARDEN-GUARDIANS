@@ -176,7 +176,7 @@ fun HomeScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .windowInsetsPadding(WindowInsets.safeDrawing)
-                .padding(horizontal = 18.dp, vertical = 12.dp),
+                .padding(horizontal = 16.dp, vertical = 8.dp),
             verticalArrangement = Arrangement.SpaceBetween
         ) {
             // Top Status Bar
@@ -326,7 +326,7 @@ fun HomeScreen(
                     Column(
                         modifier = Modifier
                             .fillMaxSize()
-                            .padding(16.dp),
+                            .padding(12.dp),
                         verticalArrangement = Arrangement.SpaceBetween,
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
@@ -335,9 +335,9 @@ fun HomeScreen(
                             horizontalArrangement = Arrangement.spacedBy(10.dp),
                             verticalAlignment = Alignment.Bottom
                         ) {
-                            PlantPortrait(type = PlantType.FROST_LILY, size = 64.dp, animTime = animPhase + 1.1f)
-                            PlantPortrait(type = PlantType.PEA_SPROUT, size = 84.dp, animTime = animPhase)
-                            PlantPortrait(type = PlantType.LASER_FERN, size = 64.dp, animTime = animPhase + 2.2f)
+                            PlantPortrait(type = PlantType.FROST_LILY, size = 54.dp, animTime = animPhase + 1.1f)
+                            PlantPortrait(type = PlantType.PEA_SPROUT, size = 70.dp, animTime = animPhase)
+                            PlantPortrait(type = PlantType.LASER_FERN, size = 54.dp, animTime = animPhase + 2.2f)
                         }
 
                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
@@ -376,7 +376,7 @@ fun HomeScreen(
                                 topColor = Color(0xFF7CB342),
                                 bottomColor = MeadowGreen,
                                 borderColor = MeadowGreenDark,
-                                height = 56.dp,
+                                height = 50.dp,
                                 modifier = Modifier.weight(1.25f),
                                 tag = "home_play_button"
                             )
@@ -387,7 +387,7 @@ fun HomeScreen(
                                 topColor = Color(0xFFFF7043),
                                 bottomColor = BoomCrimson,
                                 borderColor = BoomCrimsonDark,
-                                height = 56.dp,
+                                height = 50.dp,
                                 modifier = Modifier.weight(1f),
                                 tag = "home_survival_button"
                             )

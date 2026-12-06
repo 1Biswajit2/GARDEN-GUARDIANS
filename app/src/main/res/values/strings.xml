@@ -31,4 +31,10 @@
     <string name="cd_stars_icon">Earned stars</string>
     <string name="cd_shovel_tool">Shovel tool to remove a plant</string>
     <string name="cd_speed_toggle">Toggle battle speed between 1x and 2x</string>
+    <string name="label_ad_disclosure">Advertisement</string>
+    <string name="settings_privacy_title">Privacy &amp; Ad Preferences</string>
+    <string name="settings_privacy_desc">Your game progress is saved locally on your device. Family-friendly (G-rated) banner ads appear only in the bottom menu bar and never during gameplay.</string>
+    <string name="btn_manage_ad_privacy">Manage Ad Privacy</string>
+    <string name="toast_privacy_updated">Ad privacy preferences updated</string>
+    <string name="toast_privacy_unavailable">Privacy options are not required in your region right now</string>
 </resources>

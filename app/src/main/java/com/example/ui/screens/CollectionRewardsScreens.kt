@@ -45,6 +45,7 @@ import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.MonetizationOn
 import androidx.compose.material.icons.filled.MusicNote
 import androidx.compose.material.icons.filled.MusicOff
+import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material.icons.filled.VolumeOff
 import androidx.compose.material.icons.filled.VolumeUp
 import androidx.compose.material3.AlertDialog
@@ -71,6 +72,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -605,6 +607,8 @@ fun AchievementsScreen(
 @Composable
 fun SettingsScreen(
     uiState: AppUiState,
+    isPrivacyOptionsRequired: Boolean,
+    onManageAdPrivacy: () -> Unit,
     onUpdateSettings: (Float?, Float?, Boolean?, Boolean?, Boolean?) -> Unit,
     onResetProgress: () -> Unit,
     onBack: () -> Unit
@@ -745,6 +749,47 @@ fun SettingsScreen(
                             modifier = Modifier.testTag("settings_autocollect_switch"),
                             colors = SwitchDefaults.colors(checkedThumbColor = Color.White, checkedTrackColor = MeadowGreen)
                         )
+                    }
+
+                    // Privacy & Ad Preferences Disclosure Card
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(CreamCard)
+                            .padding(horizontal = 14.dp, vertical = 10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Filled.PrivacyTip,
+                            contentDescription = stringResource(R.string.settings_privacy_title),
+                            tint = MeadowGreenDark,
+                            modifier = Modifier.size(26.dp)
+                        )
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = stringResource(R.string.settings_privacy_title),
+                                style = MaterialTheme.typography.titleMedium,
+                                color = InkBrown
+                            )
+                            Text(
+                                text = stringResource(R.string.settings_privacy_desc),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MutedBark
+                            )
+                        }
+                        if (isPrivacyOptionsRequired) {
+                            GardenSculptedButton(
+                                text = stringResource(R.string.btn_manage_ad_privacy),
+                                onClick = onManageAdPrivacy,
+                                topColor = SunlitLeaf,
+                                bottomColor = MeadowGreen,
+                                borderColor = MeadowGreenDark,
+                                height = 48.dp,
+                                tag = "settings_ad_privacy_button"
+                            )
+                        }
                     }
 
                     // Stats summary + Reset button
